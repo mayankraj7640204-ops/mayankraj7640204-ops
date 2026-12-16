@@ -23,8 +23,7 @@ My interests include software development, artificial intelligence, agentic syst
 - 🎓 Computer Science Engineering student
 - 🤖 Exploring AI, agentic AI, and intelligent systems
 - 💻 Interested in software engineering and full-stack development
-- 🚀 Hackathon enthusiast and project builder
-- 🌱 Preparing for GSoC 2027
+- 🚀 Hackathon project builder
 - 🤝 Open to collaborating on meaningful projects
 
 ---
@@ -43,25 +42,6 @@ My interests include software development, artificial intelligence, agentic syst
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,css,react,tailwind,supabase,firebase,git,github,vscode,postman&theme=dark" alt="Technologies and tools" />
 </p>
-
----
-
-## 🚀 Featured projects
-
-### [Cybersecurity_ltm](https://github.com/mayankraj7640204-ops/Cybersecurity_ltm)
-Cybersecurity learning and exploration.
-
-### [Web_3](https://github.com/mayankraj7640204-ops/Web_3)
-Experiments exploring Web3.
-
-### [Wander-Minds](https://github.com/mayankraj7640204-ops/Wander-Minds)
-A TypeScript project exploring creative web experiences.
-
-### [lewis-hamilton-tribute](https://github.com/mayankraj7640204-ops/lewis-hamilton-tribute)
-A tribute page built with CSS.
-
-### [Aura999-](https://github.com/mayankraj7640204-ops/Aura999-) · [new_Aura](https://github.com/mayankraj7640204-ops/new_Aura)
-Ongoing creative experiments.
 
 ---
 
