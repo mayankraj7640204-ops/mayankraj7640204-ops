@@ -78,3 +78,12 @@ My interests include software development, artificial intelligence, agentic syst
 Thanks for visiting my profile! ⭐
 
 </div>
+
+
+---
+
+## 🕹 Contribution run
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mayankraj7640204-ops/mayankraj7640204-ops/output/contribution-snake.gif" alt="Animated contribution calendar" width="100%" />
+</p>
