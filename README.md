@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img width="100%" src="./banner.png" alt="Welcome to Mayank's GitHub" />
+<img width="100%" src="./banner-breeze.gif" alt="Monochrome landscape with drifting breeze and flowing water" />
 
 <br />
 
