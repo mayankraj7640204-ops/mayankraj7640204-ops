@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:090a0d,50:25272c,100:090a0d&text=Welcome%20to%20Mayank's%20GitHub&fontColor=eeeeee&fontSize=34&fontAlignY=42&desc=%3C%2F%3E&descSize=20&descAlignY=60" alt="Welcome to Mayank's GitHub" />
+<img width="100%" src="./banner.png" alt="Welcome to Mayank's GitHub" />
 
 <br />
 
