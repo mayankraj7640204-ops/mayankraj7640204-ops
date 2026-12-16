@@ -12,6 +12,12 @@
 
 </div>
 
+<br />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=555555&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Exploring+AI+and+Agentic+Systems;Building+Practical+Software+Solutions;Learning+%C2%B7+Building+%C2%B7+Iterating" alt="Animated introduction" />
+
+<br />
+
 ---
 
 ## ♙ About me
