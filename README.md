@@ -71,23 +71,6 @@ My interests include software development, artificial intelligence, agentic syst
 
 ---
 
-## 📊 GitHub statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mayankraj7640204-ops&show_icons=true&theme=transparent&hide_border=true&title_color=eeeeee&text_color=c9c9c9&icon_color=eeeeee" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayankraj7640204-ops&layout=compact&theme=transparent&hide_border=true&title_color=eeeeee&text_color=c9c9c9" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img width="80%" src="https://streak-stats.demolab.com?user=mayankraj7640204-ops&theme=transparent&hide_border=true&ring=eeeeee&fire=eeeeee&currStreakLabel=eeeeee&sideLabels=c9c9c9&dates=999999&currStreakNum=eeeeee&sideNums=eeeeee" alt="GitHub contribution streak" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=mayankraj7640204-ops&bg_color=0d1117&color=c9c9c9&line=eeeeee&point=ffffff&area=true&hide_border=true" alt="GitHub contribution graph" />
-</p>
-
----
-
 <div align="center">
 
 **BUILDING · LEARNING · EXPERIMENTING · REPEATING**
