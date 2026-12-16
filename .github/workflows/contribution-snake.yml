@@ -1,4 +1,4 @@
-name: Generate contribution calendar animation
+name: Mayank's contribution calendar
 on:
   schedule:
     - cron: "17 0 * * *"
@@ -12,13 +12,13 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate contribution snake
+      - name: Generate Mayank's contribution calendar
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/contribution-snake.svg?palette=github-dark
-            dist/contribution-snake.gif?palette=github-dark&color_snake=%23f0f0f0
+            dist/contribution-snake.svg?palette=github-dark&color_snake=%23d9f99d&color_dots=%230d1117,%231a1c20,%233a3d43,%23a3a3a3,%23f0f0f0
+            dist/contribution-snake.gif?palette=github-dark&color_snake=%23d9f99d&color_dots=%230d1117,%231a1c20,%233a3d43,%23a3a3a3,%23f0f0f0
       - name: Publish animation to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
